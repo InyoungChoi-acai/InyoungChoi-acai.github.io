@@ -39,7 +39,7 @@ title: ""
 
 ### Ongoing
   1. **(Under review)** **I. Choi**, S. Kim, M. Kim, I. Kim and J. P. Choi, "Intelligent Virtual Network Embedding with Martingale Analysis in LEO Mega-Constellations", IEEE Transactions on Mobile Computing.
-  2. **(Under review)** **I. Choi**, S. Kim, T. Im, and J. P. Choi, "Dynamic Virtual Network Embedding for Online Task Offloading in LEO Mega-Constellations", IEEE Transactions on Mobile Computing.
+  2. **(Under review)** **I. Choi**, S. Kim, T. Im, and J. P. Choi, "Dynamic Virtual Network Embedding for Online Task Offloading in LEO Mega-Constellations", IEEE Transactions on Vehicular Technology.
   3. **(Under review)** S. Kim, **I. Choi**, and J. P. Choi, “Open Mega-Constellations: A Bilevel Virtualization Framework for Multi-Tenant Constellation Sharing”, IEEE Aerospace and Electronic Systems Magazine.
 
 <br>
@@ -73,13 +73,13 @@ title: ""
 ### Undergraduate Research Associate
 **Undergraduate Research Intern at SSC Lab. (Advisor: Donghyun Cho) (Jan. 2022 - Jan. 2024)**
  1. Research for Advancing Technologies of Reusable Uncrewed Space Vehicles (Jan. 2023 - Dec. 2023) <br>
-   : Developed a dynamic simulator by using dual quaternion
+   : Developed a dynamic simulator by using dual quaternion [more]
  2. Study on the Relative Dynamics for Rendezvous Optimization Mission (Jan. 2023 - Dec. 2023) <br>
-   : Developed a rendezvous trajectory optimization algorithm using Trajectory Correction Maneuver (TCM)
+   : Developed a rendezvous trajectory optimization algorithm using Trajectory Correction Maneuver (TCM) [more]
  3. Study on the Satellite’s Attitude Control (Jul. 2022 - Dec. 2023) <br>
-   : Designed the satellite’s ADCS simulator based on Simulink and MATLAB
+   : Designed the satellite’s ADCS simulator based on Simulink and MATLAB [more]
 
-**Solid-propellant Based Retro Rocket Development (Jan. 2021 - Dec. 2021)**
+**Solid-propellant Based Retro Rocket Development (Jan. 2021 - Dec. 2021)** [more]
   1. Developed a PD controller and thrust vector control system using Arduino
   2. Designed a ground station GUI using the Processing programming language
   3. Established the flight S/W for a scientific rocket
