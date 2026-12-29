@@ -50,16 +50,17 @@ title: ""
   2. **I. Choi**, S. Kim and J. P. Choi, "A Simplified Algorithm for Online Satellite Network Slice Planning with Trade-Off Between Load-Balancing and Minimum-Hop Routing," 2024 15th International Conference on Information and Communication Technology Convergence (ICTC), 2024
 
 ### Domestic Conference Publications
-  1. **최인영**, 김성훈, 최지환, "지구 고정 빔 기반 저궤도 위성 통신 시스템의 전자 조향 빔 왜곡 및 빔 간 간섭 분석", 한국항공우주학회, 우주학술대회, Oct. 2024
-  2. **최인영**, 김성훈, 최지환, "소프트웨어 정의 위성 네트워크를 위한 지구 고정 클러스터 모델링", 한국항공우주학회, 우주학술대회, Oct. 2024
-  3. **최인영**, 김원기, 남현우, 조민선, 최정열, "다목적 소형 과학 로켓의 개발 및 시험", 한국추진공학회, 추계종합학술대회, Nov. 2023
-  4. 김원기, 남현우, **최인영** 외 4명, "PROCKET-Ⅲ 소형고체로켓의 자세제어기 개발", 한국추진공학회, 추계종합학술대회, Nov. 2021
+  1. **최인영**, 김성훈, 임태욱, 최지환, "동적 저궤도 거대 군집 위성 환경 내 온라인 태스크 오프로딩을 위한 강화 학습 기반 가상 네트워크 임베딩", 한국통신학회, 하계종합학술대회, June. 2026
+  2. **최인영**, 김성훈, 최지환, "지구 고정 빔 기반 저궤도 위성 통신 시스템의 전자 조향 빔 왜곡 및 빔 간 간섭 분석", 한국항공우주학회, 우주학술대회, Oct. 2024
+  3. **최인영**, 김성훈, 최지환, "소프트웨어 정의 위성 네트워크를 위한 지구 고정 클러스터 모델링", 한국항공우주학회, 우주학술대회, Oct. 2024
+  4. **최인영**, 김원기, 남현우, 조민선, 최정열, "다목적 소형 과학 로켓의 개발 및 시험", 한국추진공학회, 추계종합학술대회, Nov. 2023
+  5. 김원기, 남현우, **최인영** 외 4명, "PROCKET-Ⅲ 소형고체로켓의 자세제어기 개발", 한국추진공학회, 추계종합학술대회, Nov. 2021
 
 <br>
 
 ## Research Experience
 ### Graduate Research Associate
- 1. Research on Intelligent Routing Technologies for Mega-Constellation Satellite Networks (2025 - , Sponsor: KARI)
+ 1. Research on Intelligent Routing Technologies for Mega-Constellation Satellite Networks (2025 - 2026, Sponsor: KARI)
  2. Development of OBP Network Technology for Ultra-Small Communication Satellites  (2024 - 2025, Sponsor: Hanwha Systems)
  3. Study on OBP Network Routing and Handover Algorithms (2024 - 2025, Sponsor: Hanwha Systems)
 
