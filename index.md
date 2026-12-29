@@ -59,10 +59,11 @@ title: ""
 <br>
 
 ## Research Experience
-### Graduate Research Associate
- 1. Research on Intelligent Routing Technologies for Mega-Constellation Satellite Networks (2025 - 2026, Sponsor: KARI)
- 2. Development of OBP Network Technology for Ultra-Small Communication Satellites  (2024 - 2025, Sponsor: Hanwha Systems)
- 3. Study on OBP Network Routing and Handover Algorithms (2024 - 2025, Sponsor: Hanwha Systems)
+### Graduate Research Associate @ KAIST
+ 1. Research on Ultra Reliable Aerial Network framework Supporting High-density Urban Air Mobility (2026 - , Sponsor: ITRC)
+ 2. Research on Intelligent Routing Technologies for Mega-Constellation Satellite Networks (2025 - 2026, Sponsor: KARI)
+ 3. Development of OBP Network Technology for Ultra-Small Communication Satellites  (2024 - 2025, Sponsor: Hanwha Systems)
+ 4. Study on OBP Network Routing and Handover Algorithms (2024 - 2025, Sponsor: Hanwha Systems)
 
 ### Paper Reviewer
  1. IEEE Transactions on Mobile Computing
@@ -70,7 +71,7 @@ title: ""
  3. IEEE Transactions on Aerospace and Electronic Systems
  4. IEEE Communications Letters
 
-### Undergraduate Research Associate
+### Undergraduate Research Associate @ PNU
 **Undergraduate Research Intern at SSC Lab. (Advisor: Donghyun Cho) (Jan. 2022 - Jan. 2024)**
  1. Research for Advancing Technologies of Reusable Uncrewed Space Vehicles (Jan. 2023 - Dec. 2023) <br>
    : Developed a dynamic simulator by using dual quaternion [more]
