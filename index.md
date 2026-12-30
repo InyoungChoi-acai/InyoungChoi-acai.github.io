@@ -76,13 +76,13 @@ title: ""
 ### Undergraduate Research Associate @ PNU
 **Undergraduate Research Intern at SSC Lab. (Advisor: Donghyun Cho) (Jan. 2022 - Jan. 2024)**
  1. Research for Advancing Technologies of Reusable Uncrewed Space Vehicles (Jan. 2023 - Dec. 2023) <br>
-   : Developed a dynamic simulator by using dual quaternion [\[details\]](/pdf/DualQuaternion.pdf){:target="_blank"}
+   : Developed a dynamic simulator by using dual quaternion [<u>details</u>](/pdf/DualQuaternion.pdf){:target="_blank"}
  2. Study on the Relative Dynamics for Rendezvous Optimization Mission (Jan. 2023 - Dec. 2023) <br>
-   : Developed a rendezvous trajectory optimization algorithm using Trajectory Correction Maneuver (TCM) [\[details\]](/pdf/Rendezvous.pdf){:target="_blank"}
+   : Developed a rendezvous trajectory optimization algorithm using Trajectory Correction Maneuver (TCM) [<u>details</u>](/pdf/Rendezvous.pdf){:target="_blank"}
  3. Study on the Satellite’s Attitude Control (Jul. 2022 - Dec. 2023) <br>
-   : Designed the satellite’s ADCS simulator based on Simulink and MATLAB [\[details\]](/pdf/ADCS.pdf){:target="_blank"}
+   : Designed the satellite’s ADCS simulator based on Simulink and MATLAB [<u>details</u>](/pdf/ADCS.pdf){:target="_blank"}
 
-**Solid-propellant Based Retro Rocket Development (Jan. 2021 - Dec. 2021)** [\[details\]](/pdf/Pro.pdf){:target="_blank"}
+**Solid-propellant Based Retro Rocket Development (Jan. 2021 - Dec. 2021)** [<u>details</u>](/pdf/Pro.pdf){:target="_blank"}
   1. Developed a PD controller and thrust vector control system using Arduino
   2. Designed a ground station GUI using the Processing programming language
   3. Established the flight S/W for a scientific rocket
