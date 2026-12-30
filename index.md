@@ -28,7 +28,7 @@ title: ""
  
  **Bachelor's Degree (*Summa Cum Laude*) (Mar. 2018 ~ Feb. 2024)**<br>
  Aerospace Engineering, Pusan National University, Busan, South Korea (Advisor: Donghyun Cho)<br>
- Undergraduate thesis: [\[more\]](/pdf/GradThesis.pdf){:target="_blank"}
+ Undergraduate thesis: [\[다목적 소형 과학 로켓의 개발 및 시험\]](/pdf/GradThesis.pdf){:target="_blank"}
  
 
 <br>
