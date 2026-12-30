@@ -74,7 +74,7 @@ title: ""
 ### Undergraduate Research Associate @ PNU
 **Undergraduate Research Intern at SSC Lab. (Advisor: Donghyun Cho) (Jan. 2022 - Jan. 2024)**
  1. Research for Advancing Technologies of Reusable Uncrewed Space Vehicles (Jan. 2023 - Dec. 2023) <br>
-   : Developed a dynamic simulator by using dual quaternion [\[more\]](/pdf/DualQaternion.pdf){:target="_blank"}
+   : Developed a dynamic simulator by using dual quaternion [\[more\]](/pdf/DualQuaternion.pdf){:target="_blank"}
  2. Study on the Relative Dynamics for Rendezvous Optimization Mission (Jan. 2023 - Dec. 2023) <br>
    : Developed a rendezvous trajectory optimization algorithm using Trajectory Correction Maneuver (TCM) [\[more\]](/pdf/Rendezvous.pdf){:target="_blank"}
  3. Study on the Satellite’s Attitude Control (Jul. 2022 - Dec. 2023) <br>
