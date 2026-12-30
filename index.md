@@ -27,7 +27,9 @@ title: ""
  Aerospace Engineering, KAIST, Daejeon, South Korea (Advisor: Jihwan. P. Choi)<br>
  
  **Bachelor's Degree (*Summa Cum Laude*) (Mar. 2018 ~ Feb. 2024)**<br>
- Aerospace Engineering, Pusan National University, Busan, South Korea (Advisor: Donghyun Cho)
+ Aerospace Engineering, Pusan National University, Busan, South Korea (Advisor: Donghyun Cho)<br>
+ Undergraduate thesis: [\[more\]](/pdf/GradThesis.pdf){:target="_blank"}
+ 
 
 <br>
 
