@@ -106,10 +106,10 @@ title: ""
 
 ## Scholarship
   1. **Hyunsong Educational & Cultural Foundation Scholarship @ KAIST (2025 - 2029)**<br>
-  For 10 consecutive semesters, 10M KRW/semester
+  For 10 consecutive semesters, 10M KRW per semester
 
   2. **Kim Young-Han Global Leader Scholarship @ KAIST (2024)**<br>
-  For 2 consecutive semesters, 2M KRW/semester
+  For 2 consecutive semesters, 2M KRW per semester
 
   3. **Academic Excellence Scholarship @ PNU (2018, 2019 - 2023)**<br>
   For 6 undergraduate semesters
