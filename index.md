@@ -67,25 +67,25 @@ title: ""
  3. Development of OBP Network Technology for Ultra-Small Communication Satellites  (2024 - 2025, Sponsor: Hanwha Systems)
  4. Study on OBP Network Routing and Handover Algorithms (2024 - 2025, Sponsor: Hanwha Systems)
 
+### Undergraduate Research Associate @ PNU
+**Undergraduate Research Intern at SSC Lab. (Advisor: Donghyun Cho) (Jan. 2022 - Jan. 2024)**
+ 1. [<u>Details</u>](/pdf/DualQuaternion.pdf){:target="_blank"} Research for Advancing Technologies of Reusable Uncrewed Space Vehicles (Jan. 2023 - Dec. 2023) <br>
+   : Developed a dynamic simulator by using dual quaternion
+ 2. [<u>Details</u>](/pdf/Rendezvous.pdf){:target="_blank"} Study on the Relative Dynamics for Rendezvous Optimization Mission (Jan. 2023 - Dec. 2023) <br>
+   : Developed a rendezvous trajectory optimization algorithm using Trajectory Correction Maneuver (TCM)
+ 3. [<u>Details</u>](/pdf/ADCS.pdf){:target="_blank"} Study on the Satellite’s Attitude Control (Jul. 2022 - Dec. 2023) <br>
+   : Designed the satellite’s ADCS simulator based on Simulink and MATLAB
+
+[<u>Details</u>](/pdf/Pro.pdf){:target="_blank"} **Solid-propellant Based Retro Rocket Development (Jan. 2021 - Dec. 2021)**
+  1. Developed a PD controller and thrust vector control system using Arduino
+  2. Designed a ground station GUI using the Processing programming language
+  3. Established the flight S/W for a scientific rocket
+
 ### Paper Reviewer
  1. IEEE Transactions on Mobile Computing
  2. IEEE Wireless Communications
  3. IEEE Transactions on Aerospace and Electronic Systems
  4. IEEE Communications Letters
-
-### Undergraduate Research Associate @ PNU
-**Undergraduate Research Intern at SSC Lab. (Advisor: Donghyun Cho) (Jan. 2022 - Jan. 2024)**
- 1. Research for Advancing Technologies of Reusable Uncrewed Space Vehicles (Jan. 2023 - Dec. 2023) <br>
-   : Developed a dynamic simulator by using dual quaternion [<u>details</u>](/pdf/DualQuaternion.pdf){:target="_blank"}
- 2. Study on the Relative Dynamics for Rendezvous Optimization Mission (Jan. 2023 - Dec. 2023) <br>
-   : Developed a rendezvous trajectory optimization algorithm using Trajectory Correction Maneuver (TCM) [<u>details</u>](/pdf/Rendezvous.pdf){:target="_blank"}
- 3. Study on the Satellite’s Attitude Control (Jul. 2022 - Dec. 2023) <br>
-   : Designed the satellite’s ADCS simulator based on Simulink and MATLAB [<u>details</u>](/pdf/ADCS.pdf){:target="_blank"}
-
-**Solid-propellant Based Retro Rocket Development (Jan. 2021 - Dec. 2021)** [<u>details</u>](/pdf/Pro.pdf){:target="_blank"}
-  1. Developed a PD controller and thrust vector control system using Arduino
-  2. Designed a ground station GUI using the Processing programming language
-  3. Established the flight S/W for a scientific rocket
 
 <br>
 
