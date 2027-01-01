@@ -40,9 +40,9 @@ title: ""
   3. **I. Choi**, S. Kim, Y. Lee, and J. P. Choi, “A Scalable Multi-controller SDN Framework for LEO Mega-constellation via Topology Virtualization,” IEEE Internet of Things Journal, May 2025. (IF: 8.9, JCR Top 5 % in Computer Science, Information Systems)
 
 ### Ongoing
-  1. **(Under review)** **I. Choi**, S. Kim, M. Kim, I. Kim and J. P. Choi, "Intelligent Virtual Network Embedding with Martingale Analysis in LEO Mega-Constellations", IEEE Transactions on Mobile Computing.
-  2. **(Under review)** **I. Choi**, S. Kim, T. Im, and J. P. Choi, "Dynamic Virtual Network Embedding for Online Task Offloading in LEO Mega-Constellations", IEEE Transactions on Vehicular Technology.
-  3. **(Under review)** S. Kim, **I. Choi**, and J. P. Choi, “Open Mega-Constellations: A Bilevel Virtualization Framework for Multi-Tenant Constellation Sharing”, IEEE Aerospace and Electronic Systems Magazine.
+  1. **(Under review)** **I. Choi**, S. Kim, M. Kim, I. Kim and J. P. Choi, "Intelligent Virtual Network Embedding with Martingale Analysis in LEO Mega-Constellations", Submitted to IEEE Transactions on Mobile Computing.
+  2. **(Under review)** **I. Choi**, S. Kim, T. Im, and J. P. Choi, "Dynamic Virtual Network Embedding for Online Task Offloading in LEO Mega-Constellations", Submitted to IEEE Transactions on Vehicular Technology.
+  3. **(Under review)** S. Kim, **I. Choi**, and J. P. Choi, “Open Mega-Constellations: A Bilevel Virtualization Framework for Multi-Tenant Constellation Sharing”, Submitted to IEEE Aerospace and Electronic Systems Magazine.
 
 <br>
 
@@ -69,14 +69,14 @@ title: ""
 
 ### Undergraduate Research Associate @ PNU
 **Undergraduate Research Intern at SSC Lab. (Advisor: Donghyun Cho) (Jan. 2022 - Jan. 2024)**
- 1. [<u>Details</u>](/pdf/DualQuaternion.pdf){:target="_blank"} Research for Advancing Technologies of Reusable Uncrewed Space Vehicles (Jan. 2023 - Dec. 2023) <br>
+ 1. \[[<u>Details</u>]\](/pdf/DualQuaternion.pdf){:target="_blank"} Research for Advancing Technologies of Reusable Uncrewed Space Vehicles (Jan. 2023 - Dec. 2023) <br>
    : Developed a dynamic simulator by using dual quaternion
- 2. [<u>Details</u>](/pdf/Rendezvous.pdf){:target="_blank"} Study on the Relative Dynamics for Rendezvous Optimization Mission (Jan. 2023 - Dec. 2023) <br>
+ 2. \[[<u>Details</u>]\](/pdf/Rendezvous.pdf){:target="_blank"} Study on the Relative Dynamics for Rendezvous Optimization Mission (Jan. 2023 - Dec. 2023) <br>
    : Developed a rendezvous trajectory optimization algorithm using Trajectory Correction Maneuver (TCM)
- 3. [<u>Details</u>](/pdf/ADCS.pdf){:target="_blank"} Study on the Satellite’s Attitude Control (Jul. 2022 - Dec. 2023) <br>
+ 3. \[[<u>Details</u>]\](/pdf/ADCS.pdf){:target="_blank"} Study on the Satellite’s Attitude Control (Jul. 2022 - Dec. 2023) <br>
    : Designed the satellite’s ADCS simulator based on Simulink and MATLAB
 
-[<u>Details</u>](/pdf/Pro.pdf){:target="_blank"} **Solid-propellant Based Retro Rocket Development (Jan. 2021 - Dec. 2021)**
+\[[<u>Details</u>]\](/pdf/Pro.pdf){:target="_blank"} **Solid-propellant Based Retro Rocket Development (Jan. 2021 - Dec. 2021)**
   1. Developed a PD controller and thrust vector control system using Arduino
   2. Designed a ground station GUI using the Processing programming language
   3. Established the flight S/W for a scientific rocket
@@ -120,4 +120,4 @@ title: ""
 <br>
 
 ## Patents
-1. To be updated.
+1. 최인영, 김성훈, 최지환. “온라인 기반 위성 네트워크 슬라이스 계획 방법 및 그 시스템.” 등록번호: 1030322190000, 2026-10-08.
